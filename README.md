@@ -77,7 +77,9 @@ Execution order:
 
 ## Citation
 
-Paper currently under peer review — citation details to follow upon publication.
+Lazkani, B., & Ibrahim, M. (equal contribution). *Machine Learning and Tabular Foundation Models for Aerosol Optical Depth Estimation From Sentinel-2 L1C Imagery Over the Middle East: Within-Region Skill and the Spatial Generalization Gap.* Earth and Space Science (AGU). Accepted for publication, 28 November 2026. DOI: 10.1029/2026EA005451 (assigned; not active until the paper is online).
+
+The code version used in the paper is archived on Zenodo: [10.5281/zenodo.23642278](https://doi.org/10.5281/zenodo.23642278).
 
 ## License
 
