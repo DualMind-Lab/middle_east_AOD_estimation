@@ -1,5 +1,7 @@
 # Regional-Scale AOD Estimation
 
+**Paper:** [Earth and Space Science (AGU), 2027, 14(1), e2026EA005451](https://doi.org/10.1029/2026EA005451) (open access)
+
 Estimating Aerosol Optical Depth (AOD) at 550 nm over the Middle East directly from
 Sentinel-2 L1C satellite imagery, using AERONET ground station measurements as labels.
 The goal is a model that predicts AOD from a raw Sentinel-2 image patch alone — no
@@ -77,7 +79,9 @@ Execution order:
 
 ## Citation
 
-Lazkani, B., & Ibrahim, M. (equal contribution). *Machine Learning and Tabular Foundation Models for Aerosol Optical Depth Estimation From Sentinel-2 L1C Imagery Over the Middle East: Within-Region Skill and the Spatial Generalization Gap.* Earth and Space Science (AGU). Accepted for publication, 28 November 2026. DOI: 10.1029/2026EA005451 (assigned; not active until the paper is online).
+Lazkani, B., & Ibrahim, M. (2027). *Machine Learning and Tabular Foundation Models for Aerosol Optical Depth Estimation From Sentinel-2 L1C Imagery Over the Middle East: Within-Region Skill and the Spatial Generalization Gap.* *Earth and Space Science*, 14(1), e2026EA005451. https://doi.org/10.1029/2026EA005451
+
+First published 28 December 2026. Both authors contributed equally.
 
 The code version used in the paper is archived on Zenodo: [10.5281/zenodo.23642278](https://doi.org/10.5281/zenodo.23642278).
 

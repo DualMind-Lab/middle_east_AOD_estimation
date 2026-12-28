@@ -1,8 +1,8 @@
 # Paper analysis
 
-Scripts and small outputs behind the statistics, figures, and Supporting Information of the manuscript
+Scripts and small outputs behind the statistics, figures, and Supporting Information of the paper
 *Machine Learning and Tabular Foundation Models for Aerosol Optical Depth Estimation From Sentinel-2 L1C Imagery Over the Middle East:
-Within-Region Skill and the Spatial Generalization Gap* (Earth and Space Science, manuscript 2026EA005451).
+Within-Region Skill and the Spatial Generalization Gap* ([Earth and Space Science, e2026EA005451](https://doi.org/10.1029/2026EA005451)).
 
 All scripts are repository-relative (they find the repository root from their own location). Inputs that are not tracked here:
 

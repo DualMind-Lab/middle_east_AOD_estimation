@@ -20,6 +20,20 @@ keywords:
   - Middle East
   - remote sensing
 references:
+  - type: article
+    title: "Machine Learning and Tabular Foundation Models for Aerosol Optical Depth Estimation From Sentinel-2 L1C Imagery Over the Middle East: Within-Region Skill and the Spatial Generalization Gap"
+    authors:
+      - family-names: Lazkani
+        given-names: Baraa
+        orcid: "https://orcid.org/0009-0009-2501-4111"
+      - family-names: Ibrahim
+        given-names: Modar
+    journal: "Earth and Space Science"
+    volume: 14
+    issue: 1
+    year: 2027
+    doi: "10.1029/2026EA005451"
+    url: "https://doi.org/10.1029/2026EA005451"
   - type: dataset
     title: "Middle East AOD dataset: Sentinel-2 L1C image patches matched to AERONET aerosol optical depth at 550 nm"
     authors:
